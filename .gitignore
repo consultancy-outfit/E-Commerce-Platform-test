@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+coverage/
+.next/
+*.log
+.env
+.env.local
+.DS_Store
+
+# Duplicate copies of the Prisma skill docs for other editors (see backend/.claude/skills).
+# Recreate with `npx prisma init` if you use those tools.
+.windsurf/
+.agents/
